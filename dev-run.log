@@ -1,0 +1,25 @@
+
+> nextjs_tailwind_shadcn_ts@0.1.0 dev
+> nodemon --exec "npx tsx server.ts" --watch server.ts --watch src --ext ts,tsx,js,jsx 2>&1 | tee dev.log
+
+[33m[nodemon] 3.1.10[39m
+[33m[nodemon] to restart at any time, enter `rs`[39m
+[33m[nodemon] watching path(s): server.ts src/**/*[39m
+[33m[nodemon] watching extensions: ts,tsx,js,jsx[39m
+[32m[nodemon] starting `npx tsx server.ts`[39m
+[dotenv@17.2.3] injecting env (12) from .env.local -- tip: 🔐 prevent committing .env to code: https://dotenvx.com/precommit
+ℹ️ [INFO] 2025-11-12T10:36:06.761Z Validating environment variables...
+⚠️ [WARN] 2025-11-12T10:36:06.762Z Environment warnings:
+⚠️ [WARN] 2025-11-12T10:36:06.762Z ⚠️  Using default value for RATE_LIMIT_ADMIN_MAX: 50
+⚠️ [WARN] 2025-11-12T10:36:06.762Z ⚠️  Using default value for RATE_LIMIT_ADMIN_WINDOW_MS: 900000
+ℹ️ [INFO] 2025-11-12T10:36:06.762Z ✅ Environment validation passed!
+> Ready on http://0.0.0.0:3000
+> Socket.IO server running at ws://0.0.0.0:3000/api/socketio
+🔄 Checking for default admin...
+⚠️ No SUPER_ADMIN found. Please create one via database seeding.
+Run: npx prisma db seed
+🚀 Starting Auto Order Scheduler...
+⏰ Auto Order Scheduler will run every hour
+🤖 Auto Order Scheduler started
+👥 Found 0 eligible clients for auto orders (from 0 total active clients)
+ℹ️ No eligible clients found for auto order creation

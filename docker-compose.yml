@@ -1,0 +1,55 @@
+version: '3.8'
+
+services:
+  # Next.js Application
+  app:
+    build:
+      context: ./dockerfile
+      dockerfile: Dockerfile
+    ports:
+      - "3000:3000"
+    environment:
+      - NODE_ENV=development
+      - DATABASE_URL=file:./dev.db
+      - JWT_SECRET=your-super-secret-jwt-key-here
+      - NEXT_PUBLIC_SITE_URL=http://localhost:3000
+    volumes:
+      - ./src:/app/src
+      - ./prisma:/app/prisma
+      - ./dev.db:/app/dev.db
+    depends_on:
+      - db
+
+  # Database (SQLite)
+  db:
+    image: keinos/sqlite:3.45
+    restart: unless-stopped
+    environment:
+      - SQLITE_DATABASE: /app/dev.db
+    volumes:
+      - ./dev.db:/data/dev.db
+    ports:
+      - "5432:5432"
+    healthcheck:
+      test: ["CMD", "sqlite3", "/app/dev.db", "-c", "SELECT 1"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+
+  # Redis (for caching and sessions)
+  redis:
+    image: redis:7-alpine
+    restart: unless-stopped
+    ports:
+      - "6379:6379"
+    volumes:
+      - redis_data:/data
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+
+volumes:
+  dev.db:
+  redis_data:

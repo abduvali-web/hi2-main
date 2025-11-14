@@ -1,0 +1,135 @@
+{
+  "name": "Z.ai - Courier & Delivery Management",
+  "short_name": "Z.ai",
+  "description": "AI-powered courier and delivery management system with real-time tracking and optimization",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#0d6efd",
+  "orientation": "portrait-primary",
+  "scope": "/",
+  "lang": "en",
+  "dir": "ltr",
+  "categories": ["business", "productivity", "utilities"],
+  "icons": [
+    {
+      "src": "/logo.svg",
+      "sizes": "192x192",
+      "type": "image/svg",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/logo.svg",
+      "sizes": "512x512",
+      "type": "image/svg",
+      "purpose": "any maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "New Order",
+      "short_name": "New Order",
+      "description": "Create a new delivery order",
+      "url": "/order",
+      "icons": [
+        {
+          "src": "/logo.svg",
+          "sizes": "96x96"
+        }
+      ]
+    },
+    {
+      "name": "Track Order",
+      "short_name": "Track",
+      "description": "Track existing delivery order",
+      "url": "/track",
+      "icons": [
+        {
+          "src": "/logo.svg",
+          "sizes": "96x96"
+        }
+      ]
+    },
+    {
+      "name": "Dashboard",
+      "short_name": "Dashboard",
+      "description": "View delivery dashboard and analytics",
+      "url": "/dashboard",
+      "icons": [
+        {
+          "src": "/logo.svg",
+          "sizes": "96x96"
+        }
+      ]
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "/screenshots/desktop-home.png",
+      "sizes": "1280x720",
+      "type": "image/png",
+      "form_factor": "wide",
+      "label": "Desktop home screen"
+    },
+    {
+      "src": "/screenshots/mobile-orders.png",
+      "sizes": "375x667",
+      "type": "image/png",
+      "form_factor": "narrow",
+      "label": "Mobile orders screen"
+    },
+    {
+      "src": "/screenshots/desktop-tracking.png",
+      "sizes": "1280x720",
+      "type": "image/png",
+      "form_factor": "wide",
+      "label": "Desktop tracking screen"
+    }
+  ],
+  "related_applications": [],
+  "prefer_related_applications": false,
+  "edge_side_panel": {
+    "preferred_width": 400
+  },
+  "protocol_handlers": [],
+  "share_target": [],
+  "share_handler": [],
+  "launch_handler": [],
+  "file_handlers": [],
+  "permissions": {
+    "geolocation": {
+      "description": "Access location for delivery tracking"
+    },
+    "notifications": {
+      "description": "Receive delivery notifications and updates"
+    },
+    "camera": {
+      "description": "Scan delivery packages and documents"
+    },
+    "background_sync": {
+      "description": "Sync data for offline access"
+    }
+  },
+  "features": [
+    "standalone",
+    "installable",
+    "fullscreen",
+    "mobile-first"
+  ],
+  "chromeos": {
+    "required_version": "88",
+    "minimum_version": "88"
+  },
+  "edge": {
+      "required_version": "88",
+    "minimum_version": "88"
+  },
+  "firefox": {
+    "required_version": "68",
+    "minimum_version": "68"
+  },
+  "safari": {
+      "required_version": "14",
+    "minimum_version": "14"
+  }
+}
